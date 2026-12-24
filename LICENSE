@@ -1,0 +1,24 @@
+UWSPFormer Source Code License
+
+Permission is granted to copy, use, and modify the UWSPFormer source
+code, subject to the following conditions.
+
+1. Source attribution. Identify UWSPFormer as the source and include
+   https://github.com/Liuzy1209/UWSPFormer in the documentation for any
+   project that uses or modifies the code. Retain this license and any
+   existing copyright and attribution notices with copies and modified
+   versions of the code.
+
+2. Citation. Cite the following manuscript in the project documentation
+   and in any resulting publication or report that uses the code or a
+   modified version:
+
+   Zhenyu Liu, Qingsheng Xue, and Fengqin Lu, "Clarity-Guided Transformer
+   for Underwater Hyperspectral Pansharpening Under Spatially Varying
+   Blur," manuscript.
+
+   BibTeX: https://github.com/Liuzy1209/UWSPFormer#citation
+
+All other rights are reserved by the respective copyright holders,
+subject to rights available under applicable law or GitHub's Terms of
+Service.
