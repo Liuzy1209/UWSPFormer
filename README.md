@@ -14,3 +14,16 @@ python -m inference --config configs/default.json
 ```
 
 Use `--input` to supply a paired `.npz` file or directory and `--output` on the inference command to save reconstructions. The array layout is documented in `datasets/paired.py`.
+
+## Citation
+
+If you use or adapt this code, you must cite the UWSPFormer manuscript in any resulting publication, report, or project documentation.
+
+```bibtex
+@unpublished{liu_uwspformer,
+  author = {Liu, Zhenyu and Xue, Qingsheng and Lu, Fengqin},
+  title  = {Clarity-Guided Transformer for Underwater Hyperspectral Pansharpening Under Spatially Varying Blur},
+  note   = {Manuscript},
+  url    = {https://github.com/Liuzy1209/UWSPFormer}
+}
+```
