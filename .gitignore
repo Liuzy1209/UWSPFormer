@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.npz
+*.npy
+*.mat
+checkpoints/
+data/
+runs/
